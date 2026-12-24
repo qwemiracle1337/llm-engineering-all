@@ -32,8 +32,15 @@ langgraph>=1.0.9
 langgraph-checkpoint-sqlite>=2.0.6
 ddgs>=7.0.0
 
-# Security, Evaluation & Prompt Optimization (Практика 7)
+# Security, Evaluation & Prompt Optimization (Практика 7 + Ragas)
+ragas>=0.4.0
+langchain-huggingface>=0.1.2
 llm-guard==0.3.16
 giskard[llm]==2.19.2
 dspy>=3.0.0
 requests>=2.32.0
+
+# Local LLMs & Quantization (Практика «Локальные модели»)
+transformers>=4.51.0
+accelerate>=1.0.0
+huggingface-hub>=0.28.0
