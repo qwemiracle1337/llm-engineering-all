@@ -1,0 +1,17 @@
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.sqlite
+*.db
+prac2_artifacts/
+prac3_artifacts/
+prac4_artifacts/
+prac5_artifacts/
+var/
+data/
+.DS_Store
+Thumbs.db
