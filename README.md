@@ -100,6 +100,12 @@
 
 ## Запуск локально
 
+Установите зависимости из [`requirements.txt`](requirements.txt):
+
+```bash
+pip install -r requirements.txt
+```
+
 Ключи API в репозиторий не коммитятся и подгружаются из файла `.env`:
 
 ```env

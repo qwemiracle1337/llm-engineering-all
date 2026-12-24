@@ -1,0 +1,39 @@
+# Core LLM & Observability (Практика 1)
+openai>=1.60.0
+gigachat>=0.2.0
+pydantic>=2.10.0
+python-dotenv>=1.0.1
+langfuse>=2.50.0
+tiktoken>=0.8.0
+pandas>=2.2.0
+numpy>=1.26.4,<2.0.0
+scipy>=1.14.0
+matplotlib>=3.9.0
+scikit-learn>=1.5.0
+psutil>=6.0.0
+
+# RAG & Vector Databases (Блок «Базы данных для RAG»)
+pypdf>=5.0.0
+python-docx>=1.1.2
+reportlab>=4.2.0
+qdrant-client>=1.13.0
+chromadb>=0.6.0
+sentence-transformers>=3.4.0
+rank-bm25>=0.2.2
+
+# Agents, Middleware & LangGraph (Практики 5-6)
+langchain>=1.2.10
+langchain-core>=1.2.16
+langchain-community>=0.3.20
+langchain-openai>=1.1.10
+langchain-gigachat>=0.3.12
+langchain-text-splitters>=0.3.6
+langgraph>=1.0.9
+langgraph-checkpoint-sqlite>=2.0.6
+ddgs>=7.0.0
+
+# Security, Evaluation & Prompt Optimization (Практика 7)
+llm-guard==0.3.16
+giskard[llm]==2.19.2
+dspy>=3.0.0
+requests>=2.32.0
