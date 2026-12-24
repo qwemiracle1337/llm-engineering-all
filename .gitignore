@@ -1,5 +1,7 @@
 .env
 .env.*
+!.env.example
+!mcp_agent/.env.example
 .venv/
 venv/
 __pycache__/
@@ -11,7 +13,7 @@ prac2_artifacts/
 prac3_artifacts/
 prac4_artifacts/
 prac5_artifacts/
-var/
-data/
+/var/
+/data/
 .DS_Store
 Thumbs.db
