@@ -60,14 +60,14 @@
 - 5 дополнительных middleware: логирование, нормализация запросов, ограничение вызовов, SHA-256 кеширование (ускорение с 1480 мс до 1.9 мс) и уведомления;
 - расширение `StateGraph` двумя новыми нодами (`format_and_enrich` и терминальной `security_escalation_end`, ведущей в `END`), визуализация графа и проверка всех 4 веток.
 
-### 7. [`mcp_agent/`](mcp_agent/) ([отчет и логи](mcp_agent/README.md))
-**Домашнее задание по теме «Model Context Protocol (MCP)»** (также доступно в форке [`agent_top_AI`](https://github.com/qwemiracle1337/agent_top_AI))
+### 7. Домашнее задание по теме «Model Context Protocol (MCP)» (отдельный репозиторий: [`agent_top_AI`](https://github.com/qwemiracle1337/agent_top_AI))
+**Расширение MCP-сервера на FastMCP и проверка через агента**
 
 Задания:
 - расширение `mcp-server.py` на `FastMCP`: добавлен инструмент `convert_temperature` с валидацией единиц (`C`/`F`/`K`) и абсолютного нуля, улучшена обработка ошибок `get_weather` и `add`, добавлены стили в `explain_topic` и промпт `travel_guide_prompt`;
-- подключение нового ресурса `info-excursion://Kazan-trips` (`mcp_agent/src/data/kazan_trips.md`) и расширение `Paris-trips`;
-- эксперименты с промптами, ресурсами, инструментами и двумя транспортами (`stdio` vs `streamable-http`: `1371.8 мс` vs `37.7 мс` в замерах);
-- доработка агента `mcp_agent/main.py` (`GigaChat-2`) с `AgentMiddlewareRunner` (`pre_ainvoke` / `post_ainvoke`), таблицей экспериментов и логом диалога в [`mcp_agent/README.md`](mcp_agent/README.md).
+- подключение нового ресурса `info-excursion://Kazan-trips` (`src/data/kazan_trips.md`) и расширение `Paris-trips`;
+- эксперименты с промптами, ресурсами, инструментами и двумя транспортами (`stdio` vs `streamable-http`: `1371.8 мс` vs `37.7 мс`);
+- доработка агента `main.py` (`GigaChat-2`) с `AgentMiddlewareRunner` (`pre_ainvoke` / `post_ainvoke`), таблицей экспериментов и логом диалога в README форка.
 
 ### 8. [`llm_prac7_part1_agent_guards.ipynb`](llm_prac7_part1_agent_guards.ipynb)
 **Практика №7 (Часть 1): Тестирование и защита LLM-агентов (PII Detection и LLM Guard)**

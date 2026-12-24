@@ -1,7 +1,6 @@
 .env
 .env.*
 !.env.example
-!mcp_agent/.env.example
 .venv/
 venv/
 __pycache__/
