@@ -60,7 +60,16 @@
 - 5 дополнительных middleware: логирование, нормализация запросов, ограничение вызовов, SHA-256 кеширование (ускорение с 1480 мс до 1.9 мс) и уведомления;
 - расширение `StateGraph` двумя новыми нодами (`format_and_enrich` и терминальной `security_escalation_end`, ведущей в `END`), визуализация графа и проверка всех 4 веток.
 
-### 7. [`llm_prac7_part1_agent_guards.ipynb`](llm_prac7_part1_agent_guards.ipynb)
+### 7. Тема «Model Context Protocol (MCP)» (отдельный репозиторий: [`agent_top_AI`](https://github.com/qwemiracle1337/agent_top_AI))
+**Расширение MCP-сервера на FastMCP и проверка через агента**
+
+Задания:
+- добавление нового инструмента `convert_temperature` с валидацией единиц измерения и абсолютного нуля, улучшенная обработка ошибок `get_weather` и `add`;
+- подключение нового ресурса `info-excursion://Kazan-trips` из `src/data/kazan_trips.md` и обогащение `Paris-trips`;
+- эксперименты с MCP-промптами (`explain_topic`, `travel_guide_prompt`), ресурсами и обоими транспортами (`stdio` и `streamable-http`);
+- доработка агента (`main.py` на `GigaChat-2`) с middleware (`pre_ainvoke` / `post_ainvoke`), реальным логом диалога и таблицей экспериментов в README форка.
+
+### 8. [`llm_prac7_part1_agent_guards.ipynb`](llm_prac7_part1_agent_guards.ipynb)
 **Практика №7 (Часть 1): Тестирование и защита LLM-агентов (PII Detection и LLM Guard)**
 
 Задания:
@@ -68,7 +77,7 @@
 - оценка на размеченных примерах с разбором TP, пропусков (FN) и ложных срабатываний (FP);
 - `LLMGuardMiddleware` с 5 входными сканерами (`InvisibleText`, `Secrets`, `PromptInjection`, `Toxicity`, `Anonymize`) и 3 выходными (`OutToxicity`, `Sensitive`, `OutRegex`), замеры задержек и влияние на ответы `GigaChat-2`.
 
-### 8. [`llm_prac7_part2_giskard.ipynb`](llm_prac7_part2_giskard.ipynb)
+### 9. [`llm_prac7_part2_giskard.ipynb`](llm_prac7_part2_giskard.ipynb)
 **Практика №7 (Часть 2): Оценка и тестирование безопасности RAG с Giskard**
 
 Задания:
@@ -78,7 +87,7 @@
 - сравнение `GigaChat-2` (1 issue), `GigaChat-3-Pro` (0 issues) и `OpenRouter Nemotron-30B`;
 - тест робастности к переформулировкам, упрощению, усложнению и опечаткам.
 
-### 9. [`llm_prac7_part3_gepa.ipynb`](llm_prac7_part3_gepa.ipynb)
+### 10. [`llm_prac7_part3_gepa.ipynb`](llm_prac7_part3_gepa.ipynb)
 **Практика №7 (Часть 3): Оптимизация промптов с DSPy и GEPA**
 
 Задания:
